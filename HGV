@@ -86,11 +86,18 @@ int main(void) {
 
 #include <stdio.h>
 int main(){
-    int ae = 0;
+    int num = 0;
     printf("choose a number");
-    scanf("%d", &ae);
-    int r = ae / 2;
-    printf("%d",r);
+    scanf("%d", &num);
+    if (num == 0){
+        printf("0");
+    }
+    else if (num%2 == 0){
+       printf("even"); 
+    }
+    else{
+        printf("odd");
+    }
 
 
 
