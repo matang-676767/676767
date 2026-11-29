@@ -72,3 +72,182 @@ int main(void) {
 //no &
 //no leading space before %c to skip the left over newline
 //Fixed format specifier order and removed literal &
+
+
+
+
+
+
+
+
+
+
+
+
+#include <stdio.h>
+int main(){
+    int ae = 0;
+    printf("choose a number");
+    scanf("%d", &ae);
+    int r = ae / 2;
+    printf("%d",r);
+
+
+
+
+
+
+return 0;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// #include <stdio.h>
+
+// int main() {
+//     int a ;
+//     printf("can you type a numeber\n");
+//     scanf("%d", &a);
+//     if (a >= 0){
+//         printf("positive");
+//     }
+        
+//     else if (a <= 0){
+//        printf("negetive");
+//     }
+        
+//     else if (a == 0){
+//         printf("positive");
+//     }
+        
+//     return 0;
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// #include <stdio.h>
+//     int main(){
+//     int e = 0;
+//     printf("what is your score\n");
+//     scanf("%d", &e);
+//     if (e >= 60){
+//         printf("pass");
+//     }
+//     else if (e == 60){
+//         printf("pass");
+//     }
+//     else if (e <= 60 ){
+//         printf("fail");
+//     }
+//         return 0;
+//     }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//#include <stdio.h>
+// int main(){
+//     int ae = 0;
+//     printf("what is temp\n");
+//     scanf("%d", &ae);
+//     if (ae == 15,30){
+//         printf("you should wear t-shirt");
+//     }
+//     else if (ae == 0,14){
+//         printf("you should wear jacket");
+//     }
+    
+//     return 0;
+// }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+//#include <stdio.h>
+
+// int main() {
+//     int price = 115;
+//     int age = 0;
+
+//     printf("How old are you?\n");
+//     scanf("%d", &age);
+
+//     if (age <= 15 || age >= 65) {
+//         int discount = (price * 0.67);
+//         int disprice = price - discount;
+//         printf("The price is %d", disprice );
+//         printf(" baht");
+//     } else {
+//         printf("Price is %d", price);
+//         printf(" baht");
+//     }
+
+//     return 0;
+// }
+
