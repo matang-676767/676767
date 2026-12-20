@@ -408,3 +408,61 @@ int main() {
     }
     return 0;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#include <stdio.h>
+#include <string.h>
+
+int main(void)
+{
+    char puepoue[100];   /* str puepoue -> character array holding the input name */
+    int x = 1;
+    char q[100];
+    int money;
+    /* str q -> declared in the original but never used */
+
+    while (x < 2) {
+        printf("input name : ");
+        scanf("%99s", &puepoue);          
+        
+        printf("mhow many money do you have(bath) \n");
+        scanf("%d", &money);
+
+        if( money >= 500){
+            printf("sit bat tong\n");
+        }
+        else if (money <= 500 || money == 500){
+            printf("hong tum ma da\n");
+        }
+        else if (money <= 5000 || money == 5000){
+            printf("hong vip\n");
+        }
+        /* array name is already a pointer, so no & needed; width limit prevents overflow */
+        if (strcmp(puepoue, "q") == 0) { /* strings are compared with strcmp, not = */
+            x = 4;
+        }
+    }
+
+return 0;
+}
