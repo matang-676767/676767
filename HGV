@@ -356,3 +356,55 @@ int main() {
    
     return 0;
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#include <stdio.h>
+
+int main() {
+    char ae[100];
+    int i = 0;
+    int c = 1; 
+    while (i < c){
+        printf("input favorite food : ");
+        scanf("%s", &ae);
+        printf("your favorite food is %s\n", ae);
+        i++;
+    }
+    return 0;
+}
