@@ -258,3 +258,55 @@ return 0;
 //     return 0;
 // }
 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#include <stdio.h>
+
+int main() {
+    int x;
+    printf("pick a number");
+    scanf("%d", &x);
+    while(x >= 0){
+        printf("%d\n", x);
+        x = x - 1;
+    }
+    printf("start");
+   
+    return 0;
+}
